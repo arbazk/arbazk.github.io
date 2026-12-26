@@ -22,8 +22,10 @@ src/
   demos/         one demo per job
   lib/           the logic behind the demos, and its tests
   style.css      layout, type and colour
+writing/         articles in Markdown
 scripts/
   prerender.mjs  writes the page's HTML at build time
+  writing.mjs    turns each article into a page
 ```
 
 - **The text is in the HTML.** The build renders the page once, so search engines and visitors get it before any JavaScript runs. React then takes over the same markup.

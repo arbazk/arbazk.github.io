@@ -31,6 +31,11 @@ export function Projects() {
           <h3>Python services</h3>
           <p>Small REST services in FastAPI and PostgreSQL that I built to prototype internal tools, with async endpoints and Pydantic validation.</p>
         </article>
+        <article>
+          <h3>Drag and drop without a library</h3>
+          <p>How to build a small schedule board in React, with snapping, clash checks and keyboard support.</p>
+          <p><a className="link" href="/writing/drag-and-drop-schedule-in-react/">Read the article</a></p>
+        </article>
       </div>
     </section>
   );

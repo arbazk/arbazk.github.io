@@ -39,5 +39,7 @@ jobs:
       - name: Tell search engines the page changed
         continue-on-error: true
         run: |
-          curl -sS --retry 2 -o /dev/null -w 'IndexNow answered %{http_code}\n' \
-            'https://api.indexnow.org/indexnow?url=https%3A%2F%2Farbazk.github.io%2F&key=9b421acd3344ce1a7abbe16e29edd857'
+          for url in $(grep -oP '(?<=<loc>)[^<]+' dist/sitemap.xml); do
+            curl -sS --retry 2 -G -o /dev/null -w "$url %{http_code}\n" \
+              --data-urlencode "url=$url" -d 'key=9b421acd3344ce1a7abbe16e29edd857' https://api.indexnow.org/indexnow
+          done

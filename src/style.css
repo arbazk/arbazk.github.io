@@ -33,7 +33,7 @@ button{cursor:pointer}
 .try{display:none}
 
 /* page frame: every section shares one column */
-.hero,.career,.note,.job,.projects,.skills,.contact,footer,.nav{padding-inline:max(var(--gutter),calc((100% - 1200px)/2))}
+.hero,.career,.note,.job,.projects,.skills,.contact,.writing,footer,.nav{padding-inline:max(var(--gutter),calc((100% - 1200px)/2))}
 
 /* navigation */
 .nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:4px;padding-block:8px;background:#fff;border-bottom:1px solid var(--rule)}
@@ -195,9 +195,24 @@ input[type=range]:active::-webkit-slider-thumb{width:24px}
 .projects{padding-block:clamp(64px,10vh,104px) 0}
 .feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,4.5vw,64px);align-items:start;margin-top:28px}
 .shot img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--rule)}
-.also{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(28px,4.5vw,64px);margin-top:clamp(36px,6vh,56px)}
+.also{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px clamp(28px,4.5vw,64px);margin-top:clamp(36px,6vh,56px)}
 .also h3{font-size:20px}
 .also p{margin-top:8px;max-width:38em}
+
+/* articles */
+.writing{padding-block:clamp(40px,7vh,72px) 0}
+.writing>*{max-width:44rem}
+.writing h1{font-size:clamp(34px,4.2vw,52px);line-height:1.08;text-wrap:balance}
+.writing h2{margin-top:52px;font-size:clamp(24px,2.2vw,30px)}
+.writing>p,.writing ul{margin-top:18px;font-size:18.5px;text-wrap:pretty}
+.writing .byline{font-size:16px;color:var(--soft)}
+.writing a{color:var(--link);font-weight:600;transition:color .2s}
+.writing a:hover{color:var(--ink)}
+.writing ul{list-style:disc;padding-left:1.2em}
+.writing li+li{margin-top:10px}
+.writing code{font:.88em/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.writing :not(pre)>code{padding:.15em .38em;border-radius:4px;background:var(--panel);overflow-wrap:break-word}
+.writing pre{max-width:56rem;margin:22px 0 0;padding:18px 20px;border-radius:8px;background:var(--panel)!important;overflow-x:auto;font-size:16px}
 
 /* skills */
 .skills{padding-block:clamp(64px,10vh,104px) 0}
