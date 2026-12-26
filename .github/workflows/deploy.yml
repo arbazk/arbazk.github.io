@@ -35,3 +35,9 @@ jobs:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v5
+      # Bing and the other IndexNow search engines check the key file in public/.
+      - name: Tell search engines the page changed
+        continue-on-error: true
+        run: |
+          curl -sS --retry 2 -o /dev/null -w 'IndexNow answered %{http_code}\n' \
+            'https://api.indexnow.org/indexnow?url=https%3A%2F%2Farbazk.github.io%2F&key=9b421acd3344ce1a7abbe16e29edd857'
