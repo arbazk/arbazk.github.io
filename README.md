@@ -16,6 +16,4 @@ To run it, serve the folder with any static server, for example `npx serve`.
 
 The page respects the "reduce motion" setting.
 
-`learn-frontend/` is a practice page from 2022 that used to live at this address.
-
 Font: Hanken Grotesk, under the SIL Open Font License (see `assets/fonts`).
