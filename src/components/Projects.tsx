@@ -1,4 +1,4 @@
-import cvBuilder from '../assets/cv-builder.webp';
+import cvPerch from '../assets/cvperch.webp';
 
 export function Projects() {
   return (
@@ -6,19 +6,18 @@ export function Projects() {
       <h2>Projects</h2>
       <div className="feature">
         <div className="copy">
-          <h3>CV Builder</h3>
-          <p>Keep a CV for each job, see it live in three designs, match it to a job ad, then download or share it. It's my own full-stack project in TypeScript, React, Node.js, Express and MongoDB.</p>
+          <h3>CVPerch</h3>
+          <p>A free CV builder, live at cvperch.com. You see the finished page as you type, and you can download your CV without an account. It's my own full-stack project in TypeScript, React, Node.js, Express and MongoDB.</p>
           <ul>
+            <li>There are fourteen designs, and the text moves with you when you switch.</li>
             <li>Job match shows which skills in an ad the CV mentions, and which it doesn't.</li>
-            <li>The PDF looks like the preview and keeps real text, so hiring software can read it.</li>
+            <li>The PDF keeps real text, so hiring software can read it.</li>
             <li>A share link opens the CV without the phone number or address, and can be turned off at any time.</li>
-            <li>One command starts a demo with sample data, and it needs no database. The same tests check the demo's storage and MongoDB.</li>
-            <li>The API takes the owner of a CV from the sign-in token, never from the browser's request, so one user can't change another's CV.</li>
           </ul>
-          <p className="actions"><a className="btn" href="https://github.com/arbazk/cv-builder">See it on GitHub</a></p>
+          <p className="actions"><a className="btn" href="https://cvperch.com/">Open CVPerch</a></p>
         </div>
         <div className="shot">
-          <img src={cvBuilder} width="1440" height="860" loading="lazy" alt="CV Builder with sample data: layout choices on the left, and the CV they shape on the right" />
+          <img src={cvPerch} width="1404" height="838" loading="lazy" alt="CVPerch's home page with sample data: the form on the left, and the CV it fills in on the right" />
         </div>
       </div>
       <div className="also">
