@@ -31,6 +31,11 @@ export function Projects() {
           <p>Small REST services in FastAPI and PostgreSQL that I built to prototype internal tools, with async endpoints and Pydantic validation.</p>
         </article>
         <article>
+          <h3>Optional route parameters in NestJS</h3>
+          <p>Three ways to write them, what each one does to your Swagger docs, and the bug I fixed in NestJS Swagger along the way.</p>
+          <p><a className="link" href="/writing/nestjs-optional-route-parameter-swagger/">Read the article</a></p>
+        </article>
+        <article>
           <h3>Drag and drop without a library</h3>
           <p>How to build a small schedule board in React, with snapping, clash checks and keyboard support.</p>
           <p><a className="link" href="/writing/drag-and-drop-schedule-in-react/">Read the article</a></p>

@@ -20,6 +20,7 @@ src/
   jobs.ts        the text and dates of every job
   components/    the sections of the page
   demos/         one demo per job
+  freelance/     the freelance page
   lib/           the logic behind the demos, and its tests
   style.css      layout, type and colour
 writing/         articles in Markdown

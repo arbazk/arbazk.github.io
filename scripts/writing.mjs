@@ -71,6 +71,7 @@ ${html}</article>
 </main>
 <footer>
 <p>Arbaz Khan</p>
+<p><a href="/freelance/">See my freelance page</a></p>
 <p><a href="/">Back to my portfolio</a></p>
 </footer>
 </body>
@@ -84,7 +85,7 @@ export async function writeArticles(home) {
   const assets = [...home.matchAll(/<link rel="(?:stylesheet|preload)"[^>]*>/g)].map(([tag]) => tag).join('\n');
   if (!assets.includes('stylesheet')) throw new Error('No stylesheet on the home page');
 
-  const highlighter = await createHighlighter({ themes: ['github-light-high-contrast'], langs: ['ts', 'tsx', 'css'] });
+  const highlighter = await createHighlighter({ themes: ['github-light-high-contrast'], langs: ['ts', 'tsx', 'css', 'json', 'text'] });
   const marked = new Marked({
     renderer: {
       // Long lines scroll inside their own box, so the box takes keyboard focus.

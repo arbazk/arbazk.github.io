@@ -23,7 +23,10 @@ export function Contact() {
     <section className="contact" id="contact">
       <h2>Contact</h2>
       <div className="reach">
-        <p className="lead">I can start immediately, in the UAE or remotely.</p>
+        <div>
+          <p className="lead">I can start immediately, in the UAE or remotely.</p>
+          <p className="freelance-link">Have a project instead of a job? <a className="link" href="/freelance/">See my freelance page</a></p>
+        </div>
         <ul>
           <li><a href="mailto:arbaazkhan681@gmail.com">arbaazkhan681@gmail.com</a><CopyButton text="arbaazkhan681@gmail.com" label="Copy email address" /></li>
           <li><a href="tel:+971521597701">+971 52 159 7701</a><CopyButton text="+971521597701" label="Copy phone number" /></li>

@@ -15,6 +15,7 @@ export function App() {
         <a href="#work">Work</a>
         <a className="wide-only" href="#projects">Projects</a>
         <a href="#skills">Skills</a>
+        <a className="wide-only" href="/freelance/">Freelance</a>
         <a href="#contact">Contact</a>
       </nav>
       <main>

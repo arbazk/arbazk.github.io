@@ -6,7 +6,7 @@ export function Hero() {
       <p>
         I've worked on <a href="#wipro">pensions for Phoenix Group</a>, <a href="#neosoft">lending for Moneycontrol</a>, <a href="#albilad">Saudi Aramco's smart city</a> and <a href="#laminaar">flight scheduling</a>.
       </p>
-      <p>In the UAE and available immediately, on-site or remote.</p>
+      <p>In Dubai and available immediately, on-site or remote.</p>
       <p className="actions">
         <a className="btn" href="#work">See my work</a>
         <a className="link" href="#contact">Contact me</a>
